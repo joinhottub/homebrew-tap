@@ -5,13 +5,13 @@
 class Heart < Formula
   desc "Language for music and small WebAssembly programs, built on Blood"
   homepage "https://heart.hottub.tech"
-  version "0.1.1"
+  version "0.1.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.1/heart-Darwin-arm64.tar.gz", using: :nounzip
-      sha256 "836eb38bb06fe2bb97cc562d3391806e4fe311fc02651d4aa4c1d492f3c0128c"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Darwin-arm64.tar.gz", using: :nounzip
+      sha256 "cb145f7538f832d0301d95e9ef97bd78a3bb70c257d0b0e73268096e6760604b"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-macos-arm64.tar.gz"
@@ -22,8 +22,8 @@ class Heart < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.1/heart-Linux-x86_64.tar.gz", using: :nounzip
-      sha256 "61999cd058d41a234e9bb162368c3a9764cf62e8ac1dbd165c0be179219c8a59"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Linux-x86_64.tar.gz", using: :nounzip
+      sha256 "946134f2bb3e3b3ccb8635767523bdf5310bbec88aa888c9301d3356a9058241"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-linux-x86_64.tar.gz"
@@ -31,8 +31,8 @@ class Heart < Formula
       end
     end
     on_arm do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.1/heart-Linux-aarch64.tar.gz", using: :nounzip
-      sha256 "1a67ff0fcbda8c594e4d7b427a323d1d978008eab95047cf09e865e2ec258f31"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Linux-aarch64.tar.gz", using: :nounzip
+      sha256 "6334cf3a3636b30549cc590279b605a6bb2cfd920a476cb7dc1c3635287c6a63"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-linux-arm64.tar.gz"
