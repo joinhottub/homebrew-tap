@@ -5,13 +5,13 @@
 class Heart < Formula
   desc "Language for music and small WebAssembly programs, built on Blood"
   homepage "https://heart.hottub.tech"
-  version "0.1.2"
+  version "0.1.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Darwin-arm64.tar.gz", using: :nounzip
-      sha256 "cb145f7538f832d0301d95e9ef97bd78a3bb70c257d0b0e73268096e6760604b"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.3/heart-Darwin-arm64.tar.gz", using: :nounzip
+      sha256 "788349a3dd118a395b6d005faecf97b3b2aac724d5a591b37ef6a2e8e54247ce"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-macos-arm64.tar.gz"
@@ -22,8 +22,8 @@ class Heart < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Linux-x86_64.tar.gz", using: :nounzip
-      sha256 "946134f2bb3e3b3ccb8635767523bdf5310bbec88aa888c9301d3356a9058241"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.3/heart-Linux-x86_64.tar.gz", using: :nounzip
+      sha256 "e0b43f4bdce6f7d71115469d121e67cb75d6ad4b0bd339c7d0936c9a7682ec5c"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-linux-x86_64.tar.gz"
@@ -31,8 +31,8 @@ class Heart < Formula
       end
     end
     on_arm do
-      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.2/heart-Linux-aarch64.tar.gz", using: :nounzip
-      sha256 "6334cf3a3636b30549cc590279b605a6bb2cfd920a476cb7dc1c3635287c6a63"
+      url "https://github.com/joinhottub/heartlang/releases/download/heart-v0.1.3/heart-Linux-aarch64.tar.gz", using: :nounzip
+      sha256 "33245bb848919f7b0b085e0d980f45446866ada73761e904ea2879cc7e842dc8"
 
       resource "blood" do
         url "https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-linux-arm64.tar.gz"
@@ -59,6 +59,9 @@ class Heart < Formula
         heart run
 
       heart run and heart build need a C compiler; heart doctor says whether you have one.
+
+      On a desktop, heart setup gives .heart files their icon. Before you uninstall Heart,
+      heart remove --yes takes it back.
     TEXT
   end
 

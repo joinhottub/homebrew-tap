@@ -21,6 +21,8 @@ heart run
 
 `heart run` prints `x..x..x.`, a rhythm called tresillo.
 
+On a desktop, `heart setup` gives `.heart` files their icon, and `heart remove --yes` takes it back.
+
 It brings along the compiler it was tried with, [Blood](https://github.com/anomalyco/blood) 0.0.30. Both come from their own
 releases on GitHub, and Homebrew checks their SHA-256. `heart run` and `heart build` need a C compiler; `heart doctor` says
 whether you have one.
